@@ -337,7 +337,7 @@ function dq() {
     [q.refund_transactions_netted, "refunds netted off against sales"],
     [q.sale_lines_with_old_product_codes_remapped, "sale lines mapped from old to new product codes (July 2025 re-numbering)"],
     [q.app_orders_converted_from_utc, "app orders moved from UTC to Melbourne time"],
-    [q.supplier_name_spellings_matched + " → " + q.official_suppliers, "supplier name spellings matched to the official list"],
+    [q.supplier_name_spellings + " → " + q.suppliers_after_matching, "supplier name spellings matched to official suppliers (" + q.suppliers_after_matching + " of the " + q.official_suppliers + " on the list deliver fresh stock)"],
     [q.gram_rows_converted_to_kg, "inventory rows converted from grams to kilograms"],
   ];
   host.replaceChildren();
