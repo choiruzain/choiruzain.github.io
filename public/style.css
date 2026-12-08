@@ -57,3 +57,4 @@ footer{display:flex;justify-content:space-between;padding:1.5rem 3rem;color:var(
 @media(max-width:900px){.feature{min-height:0}.feature .ftext{padding:2rem 1.4rem}.fphoto{width:130px;height:130px}.ftech{opacity:.6}}
 .ftech{-webkit-mask-image:linear-gradient(90deg,transparent 0 45%,#000 62%);mask-image:linear-gradient(90deg,transparent 0 45%,#000 62%)}
 @media(max-width:900px){.ftech{-webkit-mask-image:linear-gradient(180deg,transparent 0 30%,rgba(0,0,0,.35));mask-image:linear-gradient(180deg,transparent 0 30%,rgba(0,0,0,.35))}}
+section>h3{font-size:1.05rem;font-weight:600;margin:1.4rem 0 .3rem;color:var(--green)}
