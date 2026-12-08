@@ -58,3 +58,13 @@ footer{display:flex;justify-content:space-between;padding:1.5rem 3rem;color:var(
 .ftech{-webkit-mask-image:linear-gradient(90deg,transparent 0 45%,#000 62%);mask-image:linear-gradient(90deg,transparent 0 45%,#000 62%)}
 @media(max-width:900px){.ftech{-webkit-mask-image:linear-gradient(180deg,transparent 0 30%,rgba(0,0,0,.35));mask-image:linear-gradient(180deg,transparent 0 30%,rgba(0,0,0,.35))}}
 section>h3{font-size:1.05rem;font-weight:600;margin:1.4rem 0 .3rem;color:var(--green)}
+/* hero v2: readable background, open-to line, buttons */
+.feature .ftext{max-width:min(760px,56%)}
+.ftech{-webkit-mask-image:linear-gradient(90deg,transparent 0 52%,#000 86%);mask-image:linear-gradient(90deg,transparent 0 52%,#000 86%)}
+.ftext .open{color:var(--text);font-weight:600;margin:.2rem 0 0}
+.chips span[title]{cursor:help}
+.cta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.3rem}
+.cta a{display:inline-block;padding:.5rem 1.05rem;border:1.5px solid var(--green);border-radius:6px;background:#fff;color:var(--green);font-weight:600;text-decoration:none}
+.cta a:hover{background:var(--green-l)}
+.cta a:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+@media(max-width:900px){.feature .ftext{max-width:none}.ftech{opacity:.21}}
